@@ -1,0 +1,4 @@
+venv/
+*.parquet
+AIS_*.csv
+.ipynb_checkpoints/
