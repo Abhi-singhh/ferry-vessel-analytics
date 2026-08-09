@@ -1,4 +1,5 @@
 # BC Coastal Ferry Traffic — AIS Delay Detection
+![Dashboard](dashboard_screenshot.png)
 
 End-to-end analytics pipeline analyzing vessel traffic in the Vancouver–Victoria–Puget Sound
 corridor using public AIS (Automatic Identification System) data, built as portfolio prep for
