@@ -1,4 +1,7 @@
 # BC Coastal Ferry Traffic — AIS Delay Detection
+
+![AIS Validation Tests](https://github.com/Abhi-singhh/ferry-vessel-analytics/actions/workflows/ais-ci.yml/badge.svg)
+
 ![Dashboard](dashboard_screenshot.png)
 
 End-to-end analytics pipeline analyzing vessel traffic in the Vancouver–Victoria–Puget Sound
