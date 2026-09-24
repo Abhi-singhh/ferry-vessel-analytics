@@ -2,3 +2,6 @@ venv/
 *.parquet
 AIS_*.csv
 .ipynb_checkpoints/
+reports/
+.ci-venv/
+__pycache__/
